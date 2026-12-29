@@ -7,6 +7,13 @@ PollPath is an AI-powered civic-tech platform designed to help citizens understa
 The project combines React, Node.js, Express, Ollama, and the Qwen3:1.7B language model to provide an accessible election information experience.
 
 ---
+## Project Screenshots
+
+### AI Assistant
+![PollPath AI Assistant](ai-assistant.png)
+
+### Election Guides
+![PollPath Election Guides](election-guides.png)
 
 ## Key Features
 
